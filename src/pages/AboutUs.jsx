@@ -1,5 +1,5 @@
 import React from "react";
-import Photo from "../AboutUsPages/photo";
+import Photo from "../AboutUsPages/Photo";
 
 function AboutUs() {
   return (
